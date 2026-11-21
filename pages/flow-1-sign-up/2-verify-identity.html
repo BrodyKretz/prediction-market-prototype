@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify ID</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+    font-family: -apple-system, system-ui, sans-serif;
+    color: #111;
+  }
+  .phone {
+    width: 390px;
+    height: 780px;
+    background: #fff;
+    border-radius: 36px;
+    border: 3px solid #111;
+    padding: 50px 22px 28px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  .title { font-size: 22px; font-weight: 700; margin: 0 0 14px; }
+  .upload {
+    height: 140px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+  }
+  .button {
+    display: block;
+    width: 100%;
+    border: none;
+    font-family: inherit;
+    margin-top: auto;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    background: #111;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+<div class="phone">
+  <p class="title">Verify it's you</p>
+
+  <div class="upload">Photo of ID</div>
+  <div class="upload">Selfie</div>
+
+  <button class="button">Continue</button>
+</div>
+</body>
+</html>
