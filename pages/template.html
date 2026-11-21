@@ -4,14 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ✏️ CHANGE: the name shown in the browser tab -->
+<!-- Change: tab name -->
 <title>Screen name</title>
 
-<!--
-  STYLES
-  You shouldn't need to touch anything in here.
-  Every piece in the snippet list at the bottom of this file already has its style below.
--->
+<!-- Styles. No changes needed. -->
 <style>
   body {
     margin: 0;
@@ -97,109 +93,84 @@
 <body>
 <div class="phone">
 
-  <!-- ✏️ CHANGE: the big heading at the top of the screen -->
+  <!-- Change: screen heading -->
   <p class="title">Screen title</p>
 
-  <!--
-    ✏️ CHANGE: the middle of the screen goes here.
-    Delete this sample box and paste pieces from the SNIPPETS list at the bottom.
-    Pieces stack top to bottom in the order you paste them.
-  -->
+  <!-- Change: middle of the screen. Replace this box with snippets from below. -->
   <div class="box">Sample box. Replace me.</div>
 
-  <!--
-    ✏️ CHANGE: the buttons pinned to the bottom of the phone.
-    Keep the <div class="bottom"> wrapper. Put one or more buttons inside it.
-  -->
+  <!-- Change: bottom buttons. Keep the "bottom" wrapper. -->
   <div class="bottom">
     <button class="button">Continue</button>
   </div>
 
 </div>
+
+<!-- SNIPPETS: copy one into the middle of the screen, then change the words. -->
+
+<!-- Text box. Use <br> for a new line.
+<div class="box">
+  First line<br>
+  Second line
+</div>
+-->
+
+<!-- Bold line. Goes inside a text box.
+<b>This line is bold</b><br>
+-->
+
+<!-- Input field
+<input type="text" placeholder="Email">
+-->
+
+<!-- Tall box. For a photo, chart, or image spot.
+<div class="tall-box">Photo of ID</div>
+-->
+
+<!-- Small note
+<p class="note">Lower it any time, starts right away.</p>
+-->
+
+<!-- Section label
+<p class="label">Open trades, not settled</p>
+-->
+
+<!-- Number rows with a total line
+<div class="box">
+  <div class="row"><span>Deposited</span><span>$140.00</span></div>
+  <div class="row"><span>Withdrawn</span><span>$0.00</span></div>
+  <div class="divider"></div>
+  <div class="row"><b>Net so far</b><b>-$21.60</b></div>
+</div>
+-->
+
+<!-- Two-column choice buttons
+<div class="grid">
+  <button class="button outline">$25</button>
+  <button class="button outline">$50</button>
+  <button class="button outline">$100</button>
+  <button class="button outline">$200</button>
+</div>
+-->
+
+<!-- Solid button. Goes inside the bottom wrapper.
+<button class="button">Continue</button>
+-->
+
+<!-- Outline button. Goes inside the bottom wrapper.
+<button class="button outline">Not now</button>
+-->
+
+<!-- Dashed button, for one that's turned off. Goes inside the bottom wrapper.
+<button class="button dashed">Continue</button>
+-->
+
+<!-- Two stacked bottom buttons. Replaces the whole bottom section.
+<div class="bottom">
+  <button class="button">Set $100 for Nov 1</button>
+  <button class="button outline">Never mind</button>
+</div>
+-->
+
 </body>
 </html>
-
-<!--
-  ==============================================================
-  SNIPPETS
-  Copy the piece you need and paste it into the middle section
-  (or into the bottom section for buttons). Then change the words.
-  ==============================================================
-
-
-  ADD A TEXT BOX
-  Use <br> wherever you want a new line.
-
-    <div class="box">
-      First line<br>
-      Second line
-    </div>
-
-
-  ADD A BOLD LINE INSIDE A BOX
-
-    <b>This line is bold</b><br>
-
-
-  ADD AN INPUT FIELD
-  The placeholder is the gray-style text shown inside the box.
-
-    <input type="text" placeholder="Email">
-
-
-  ADD A TALL PLACEHOLDER BOX (photo upload, chart, image)
-
-    <div class="tall-box">Photo of ID</div>
-
-
-  ADD A SMALL NOTE (plain text, no box)
-
-    <p class="note">Lower it any time, starts right away.</p>
-
-
-  ADD A SECTION LABEL (small caps heading, like "OPEN TRADES")
-
-    <p class="label">Open trades, not settled</p>
-
-
-  ADD LABEL / NUMBER ROWS (left side and right side), with a line before the total
-
-    <div class="box">
-      <div class="row"><span>Deposited</span><span>$140.00</span></div>
-      <div class="row"><span>Withdrawn</span><span>$0.00</span></div>
-      <div class="divider"></div>
-      <div class="row"><b>Net so far</b><b>−$21.60</b></div>
-    </div>
-
-
-  ADD TWO-BY-TWO CHOICE BUTTONS (like $25 / $50 / $100 / $200)
-  Add or remove buttons inside; they wrap into two columns.
-
-    <div class="grid">
-      <button class="button outline">$25</button>
-      <button class="button outline">$50</button>
-      <button class="button outline">$100</button>
-      <button class="button outline">$200</button>
-    </div>
-
-
-  ADD A BUTTON (put these inside <div class="bottom"> to pin them low)
-
-    Solid black (the main action):
-    <button class="button">Continue</button>
-
-    White with outline (a second choice):
-    <button class="button outline">Not now</button>
-
-    Dashed outline (shows a button that's turned off):
-    <button class="button dashed">Continue</button>
-
-
-  ADD TWO BUTTONS STACKED AT THE BOTTOM (put here, replacing the bottom section)
-
-    <div class="bottom">
-      <button class="button">Set $100 for Nov 1</button>
-      <button class="button outline">Never mind</button>
-    </div>
-
--->
