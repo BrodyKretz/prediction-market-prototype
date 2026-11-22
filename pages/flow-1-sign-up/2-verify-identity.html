@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Verify ID</title>
+
 <style>
   body {
     margin: 0;
@@ -25,9 +27,23 @@
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
   }
+  .phone > * { flex-shrink: 0; }
+
   .title { font-size: 22px; font-weight: 700; margin: 0 0 14px; }
-  .upload {
+  .label { font-size: 13px; text-transform: uppercase; margin: 10px 0 6px; }
+  .note { font-size: 14px; line-height: 1.4; margin: 0 4px 14px; }
+
+  .box {
+    padding: 12px 10px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .tall-box {
     height: 140px;
     margin-bottom: 14px;
     border: 2px solid #111;
@@ -37,31 +53,51 @@
     justify-content: center;
     font-size: 15px;
   }
+  .row { display: flex; justify-content: space-between; padding: 3px 0; }
+  .divider { border-top: 2px solid #111; margin: 8px 0; }
+
+  input {
+    width: 100%;
+    padding: 14px 8px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+  }
+  input::placeholder { color: #111; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+
+  .bottom { margin-top: auto; }
   .button {
     display: block;
     width: 100%;
-    border: none;
-    font-family: inherit;
-    margin-top: auto;
     padding: 14px;
+    margin-top: 10px;
+    border: 2px solid #111;
     border-radius: 10px;
+    font-family: inherit;
     font-size: 16px;
     font-weight: 600;
-    text-align: center;
-    text-decoration: none;
     background: #111;
     color: #fff;
   }
+  .button.outline { background: #fff; color: #111; }
+  .button.dashed { background: #fff; color: #111; border-style: dashed; }
+  .grid .button { margin-top: 0; }
 </style>
 </head>
 <body>
 <div class="phone">
   <p class="title">Verify it's you</p>
 
-  <div class="upload">Photo of ID</div>
-  <div class="upload">Selfie</div>
+  <div class="tall-box">Photo of ID</div>
+  <div class="tall-box">Selfie</div>
 
-  <button class="button">Continue</button>
+  <div class="bottom">
+    <button class="button">Continue</button>
+  </div>
 </div>
 </body>
 </html>
