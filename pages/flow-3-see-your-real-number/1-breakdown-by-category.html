@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>By category</title>
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+    font-family: -apple-system, system-ui, sans-serif;
+    color: #111;
+  }
+  .phone {
+    width: 390px;
+    height: 780px;
+    background: #fff;
+    border-radius: 36px;
+    border: 3px solid #111;
+    padding: 50px 22px 28px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .phone > * { flex-shrink: 0; }
+
+  .title { font-size: 22px; font-weight: 700; margin: 0 0 14px; }
+  .label { font-size: 13px; text-transform: uppercase; margin: 10px 0 6px; }
+  .note { font-size: 14px; line-height: 1.4; margin: 0 4px 14px; }
+
+  .box {
+    padding: 12px 10px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .tall-box {
+    height: 140px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+  }
+  .row { display: flex; justify-content: space-between; padding: 3px 0; }
+  .divider { border-top: 2px solid #111; margin: 8px 0; }
+
+  input {
+    width: 100%;
+    padding: 14px 8px;
+    margin-bottom: 14px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+  }
+  input::placeholder { color: #111; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+
+  .bottom { margin-top: auto; }
+  .button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: 2px solid #111;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    background: #111;
+    color: #fff;
+  }
+  .button.outline { background: #fff; color: #111; }
+  .button.dashed { background: #fff; color: #111; border-style: dashed; }
+  .grid .button { margin-top: 0; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <p class="title">Your all-time number</p>
+
+  <div class="box">
+    <b>-$880.00</b>
+    <div class="row"><span>Deposited</span><span>$2,400.00</span></div>
+    <div class="row"><span>Withdrawn</span><span>$650.00</span></div>
+    <div class="row"><span>Cash in account</span><span>$870.00</span></div>
+    <div class="row"><span>In open trades</span><span>$0.00</span></div>
+    <div class="divider"></div>
+    <div class="row"><b>Net so far</b><b>-$880.00</b></div>
+  </div>
+
+  <div class="box">
+    <div class="row"><span>NFL</span><span>-$1,120.00</span></div>
+    <div class="row"><span>Politics</span><span>+$215.00</span></div>
+    <div class="row"><span>Other sports</span><span>+$25.00</span></div>
+  </div>
+</div>
+</body>
+</html>
