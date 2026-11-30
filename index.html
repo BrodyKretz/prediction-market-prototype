@@ -97,6 +97,8 @@
   .logo { font-size: 18px; font-weight: 700; }
   .avatar { width: 30px; height: 30px; border: 2px solid #111; border-radius: 50%; box-sizing: border-box; }
   .big { font-size: 40px; font-weight: 800; margin: 0 0 6px; }
+  .loss { color: #c62828; }
+  .button.gray { background: #ddd; color: #111; border-color: #ddd; }
   .box .label { margin-top: 0; }
   .small-link { display: block; font-size: 14px; margin-top: 6px; }
   .nav { display: flex; justify-content: space-around; margin: 0 -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
@@ -112,13 +114,13 @@
 
   <div class="box">
     <p class="label">Your all-time number</p>
-    <p class="big">-$21.60</p>
+    <p class="big loss">-$21.60</p>
     <div class="row"><span>Deposited</span><span>$140.00</span></div>
     <div class="row"><span>Withdrawn</span><span>$0.00</span></div>
     <div class="row"><span>Cash in account</span><span>$112.40</span></div>
     <div class="row"><span>In open trades</span><span>$6.00</span></div>
     <div class="divider"></div>
-    <div class="row"><b>Net so far</b><b>-$21.60</b></div>
+    <div class="row"><b>Net so far</b><b class="loss">-$21.60</b></div>
     <a class="small-link" href="pages/flow-3-see-your-real-number/1-breakdown-by-category.html">See it by category &gt;</a>
   </div>
 
@@ -126,7 +128,7 @@
     <a class="button outline" href="pages/flow-4-add-money/1-deposit.html">Add money</a>
     <a class="button outline" href="pages/flow-7-cash-out/1-withdraw.html">Cash out</a>
   </div>
-  <a class="button outline" href="pages/flow-6-take-a-break/1-how-long.html" style="margin: 0 0 14px;">Take a break</a>
+  <a class="button gray" href="pages/flow-6-take-a-break/1-how-long.html" style="margin: 0 0 14px;">Take a break</a>
 
   <p class="label">Open trades</p>
   <div class="box">Nuggets to win tonight, paid $6.00</div>
