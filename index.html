@@ -93,23 +93,24 @@
   a { color: inherit; }
   a.box { display: block; text-decoration: none; }
   .back { display: block; font-size: 14px; margin: -20px 0 8px; }
-  .header { display: flex; justify-content: space-between; align-items: center; margin: -20px 0 14px; }
-  .logo { font-size: 18px; font-weight: 700; }
-  .avatar { width: 30px; height: 30px; border: 2px solid #111; border-radius: 50%; box-sizing: border-box; }
+  .header { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin: -20px 0 14px; font-size: 15px; font-weight: 600; }
+  .avatar { width: 30px; height: 30px; border: 2px solid #111; border-radius: 50%; box-sizing: border-box; overflow: hidden; background: #ddd; }
   .big { font-size: 40px; font-weight: 800; margin: 0 0 6px; }
   .loss { color: #c62828; }
   .button.gray { background: #ddd; color: #111; border-color: #ddd; }
   .box .label { margin-top: 0; }
   .small-link { display: block; font-size: 14px; margin-top: 6px; }
-  .nav { display: flex; justify-content: space-around; margin: 0 -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
+  .nav { display: flex; justify-content: space-around; margin: auto -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
   .nav a { text-decoration: none; }
 </style>
 </head>
 <body>
 <div class="phone">
   <div class="header">
-    <span class="logo">[ logo ]</span>
-    <span class="avatar"></span>
+    <span>Mark Sanchez</span>
+    <span class="avatar">
+      <svg viewBox="0 0 26 26" width="26" height="26"><circle cx="13" cy="10" r="5" fill="#888"/><ellipse cx="13" cy="26" rx="9" ry="8" fill="#888"/></svg>
+    </span>
   </div>
 
   <div class="box">
@@ -129,12 +130,6 @@
     <a class="button outline" href="pages/flow-7-cash-out/1-withdraw.html">Cash out</a>
   </div>
   <a class="button gray" href="pages/flow-6-take-a-break/1-how-long.html" style="margin: 0 0 14px;">Take a break</a>
-
-  <p class="label">Open trades</p>
-  <div class="box">Nuggets to win tonight, paid $6.00</div>
-
-  <p class="label">Markets</p>
-  <a class="box" href="pages/flow-2-place-a-trade/2-market-page.html">CU vs Utah, Saturday</a>
 
   <div class="bottom nav">
     <a href="index.html"><b>Home</b></a>
