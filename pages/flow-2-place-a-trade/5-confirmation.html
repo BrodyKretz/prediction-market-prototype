@@ -80,12 +80,19 @@
     font-family: inherit;
     font-size: 16px;
     font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
     background: #111;
     color: #fff;
   }
   .button.outline { background: #fff; color: #111; }
   .button.dashed { background: #fff; color: #111; border-style: dashed; }
   .grid .button { margin-top: 0; }
+
+  a { color: inherit; }
+  a.box { display: block; text-decoration: none; }
+  .back { display: block; font-size: 14px; margin: -20px 0 8px; }
 </style>
 </head>
 <body>
@@ -102,7 +109,7 @@
   <div class="box">Settles after the game. Your all-time number stays at -$21.60 until then.</div>
 
   <div class="bottom">
-    <button class="button">Done</button>
+    <a class="button" href="../../index.html">Done</a>
   </div>
 </div>
 </body>

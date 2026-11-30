@@ -80,12 +80,19 @@
     font-family: inherit;
     font-size: 16px;
     font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
     background: #111;
     color: #fff;
   }
   .button.outline { background: #fff; color: #111; }
   .button.dashed { background: #fff; color: #111; border-style: dashed; }
   .grid .button { margin-top: 0; }
+
+  a { color: inherit; }
+  a.box { display: block; text-decoration: none; }
+  .back { display: block; font-size: 14px; margin: -20px 0 8px; }
 </style>
 </head>
 <body>
@@ -97,7 +104,7 @@
   <input type="text" placeholder="Date of birth">
 
   <div class="bottom">
-    <button class="button">Continue</button>
+    <a class="button" href="2-verify-identity.html">Continue</a>
   </div>
 </div>
 </body>

@@ -80,12 +80,19 @@
     font-family: inherit;
     font-size: 16px;
     font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
     background: #111;
     color: #fff;
   }
   .button.outline { background: #fff; color: #111; }
   .button.dashed { background: #fff; color: #111; border-style: dashed; }
   .grid .button { margin-top: 0; }
+
+  a { color: inherit; }
+  a.box { display: block; text-decoration: none; }
+  .back { display: block; font-size: 14px; margin: -20px 0 8px; }
 </style>
 </head>
 <body>
@@ -99,9 +106,9 @@
   </div>
 
   <div class="bottom">
-    <button class="button outline">Add the $10 I have left</button>
-    <button class="button outline">Change my limit</button>
-    <button class="button outline">Not now</button>
+    <a class="button outline" href="3-pick-payment.html">Add the $10 I have left</a>
+    <a class="button outline" href="../flow-5-change-your-limit/1-limits.html">Change my limit</a>
+    <a class="button outline" href="../../index.html">Not now</a>
   </div>
 </div>
 </body>
