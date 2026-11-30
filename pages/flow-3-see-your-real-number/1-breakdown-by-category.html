@@ -93,28 +93,38 @@
   a { color: inherit; }
   a.box { display: block; text-decoration: none; }
   .back { display: block; font-size: 14px; margin: -20px 0 8px; }
+  .nav { display: flex; justify-content: space-around; margin: auto -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
+  .nav a { text-decoration: none; }
+  .bottom + .nav { margin-top: 14px; }
+  .loss { color: #c62828; }
+  .gain { color: #2e7d32; }
 </style>
 </head>
 <body>
 <div class="phone">
-  <a class="back" href="../../index.html">&lt; Back</a>
   <p class="title">Your all-time number</p>
 
   <div class="box">
-    <b>-$880.00</b>
+    <b class="loss">-$880.00</b>
     <div class="row"><span>Deposited</span><span>$2,400.00</span></div>
     <div class="row"><span>Withdrawn</span><span>$650.00</span></div>
     <div class="row"><span>Cash in account</span><span>$870.00</span></div>
     <div class="row"><span>In open trades</span><span>$0.00</span></div>
     <div class="divider"></div>
-    <div class="row"><b>Net so far</b><b>-$880.00</b></div>
+    <div class="row"><b>Net so far</b><b class="loss">-$880.00</b></div>
   </div>
 
   <a class="box" href="2-category-history.html">
-    <div class="row"><span>NFL</span><span>-$1,120.00</span></div>
-    <div class="row"><span>Politics</span><span>+$215.00</span></div>
-    <div class="row"><span>Other sports</span><span>+$25.00</span></div>
+    <div class="row"><span>NFL</span><span class="loss">-$1,120.00</span></div>
+    <div class="row"><span>Politics</span><span class="gain">+$215.00</span></div>
+    <div class="row"><span>Other sports</span><span class="gain">+$25.00</span></div>
   </a>
+  <div class="nav">
+    <a href="../../index.html">Home</a>
+    <a href="../flow-2-place-a-trade/1-find-market.html">Markets</a>
+    <a href="../flow-3-see-your-real-number/1-breakdown-by-category.html"><b>Activity</b></a>
+    <a href="../flow-5-change-your-limit/1-limits.html">Account</a>
+  </div>
 </div>
 </body>
 </html>

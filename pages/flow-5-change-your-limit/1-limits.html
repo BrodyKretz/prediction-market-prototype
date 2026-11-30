@@ -93,11 +93,13 @@
   a { color: inherit; }
   a.box { display: block; text-decoration: none; }
   .back { display: block; font-size: 14px; margin: -20px 0 8px; }
+  .nav { display: flex; justify-content: space-around; margin: auto -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
+  .nav a { text-decoration: none; }
+  .bottom + .nav { margin-top: 14px; }
 </style>
 </head>
 <body>
 <div class="phone">
-  <a class="back" href="../../index.html">&lt; Back</a>
   <p class="title">Monthly deposit limit</p>
 
   <div class="box">
@@ -115,6 +117,12 @@
 
   <div class="bottom">
     <a class="button" href="3-raise-starts-next-month.html">Continue</a>
+  </div>
+  <div class="nav">
+    <a href="../../index.html">Home</a>
+    <a href="../flow-2-place-a-trade/1-find-market.html">Markets</a>
+    <a href="../flow-3-see-your-real-number/1-breakdown-by-category.html">Activity</a>
+    <a href="../flow-5-change-your-limit/1-limits.html"><b>Account</b></a>
   </div>
 </div>
 </body>

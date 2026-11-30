@@ -93,23 +93,51 @@
   a { color: inherit; }
   a.box { display: block; text-decoration: none; }
   .back { display: block; font-size: 14px; margin: -20px 0 8px; }
+  .nav { display: flex; justify-content: space-around; margin: auto -22px -28px; padding: 14px 0 20px; border-top: 2px solid #111; font-size: 14px; }
+  .nav a { text-decoration: none; }
+  .bottom + .nav { margin-top: 14px; }
+  .help { display: inline-block; width: 22px; height: 22px; border: 2px solid #111; border-radius: 50%; box-sizing: border-box; font-size: 13px; line-height: 18px; text-align: center; margin-right: 14px; }
+  .label.row { align-items: center; padding: 0; }
+  summary { list-style: none; cursor: pointer; }
+  summary::-webkit-details-marker { display: none; }
 </style>
 </head>
 <body>
 <div class="phone">
-  <a class="back" href="../../index.html">&lt; Back</a>
   <p class="title">Markets</p>
 
   <input type="text" placeholder="Search markets">
 
-  <p class="label">Football</p>
+  <details>
+    <summary class="label row"><span>Football</span><span class="help">?</span></summary>
+    <p class="note">The price is what one Yes costs. 63¢ means you pay 63¢ and get $1 if it happens, so the market thinks there's about a 63% chance.</p>
+  </details>
   <a class="box" href="2-market-page.html">
     <div class="row"><span>CU vs Utah, Saturday</span><span>63¢</span></div>
   </a>
+  <div class="box">
+    <div class="row"><span>Broncos beat Chiefs, Sunday</span><span>41¢</span></div>
+  </div>
 
   <p class="label">Basketball</p>
   <div class="box">
     <div class="row"><span>Nuggets to win tonight</span><span>58¢</span></div>
+  </div>
+
+  <p class="label">Hockey</p>
+  <div class="box">
+    <div class="row"><span>Avalanche win Thursday</span><span>47¢</span></div>
+  </div>
+
+  <p class="label">Weather</p>
+  <div class="box">
+    <div class="row"><span>Snow in Boulder by Friday</span><span>66¢</span></div>
+  </div>
+  <div class="nav">
+    <a href="../../index.html">Home</a>
+    <a href="../flow-2-place-a-trade/1-find-market.html"><b>Markets</b></a>
+    <a href="../flow-3-see-your-real-number/1-breakdown-by-category.html">Activity</a>
+    <a href="../flow-5-change-your-limit/1-limits.html">Account</a>
   </div>
 </div>
 </body>
